@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>SEKU.DESIGN — Кузьмич Сергій · WordPress &amp; Frontend</title>
+    <meta name="theme-color" content="#FBF8F3">
+    <meta name="description" content="Від макета до запуску: WordPress, Elementor, WooCommerce, Custom-Code.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600..800&family=Inter:wght@400..700&display=swap"
+        rel="stylesheet">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="hd" id="hd">
+        <div class="hd-in">
+            <a class="brand" href="#top" data-ia="home_aria" aria-label="На початок сторінки"><img src="assets/logo.svg" width="153" height="34" alt="Seku_Design"></a>
+            <nav class="nav" data-ia="nav_aria" aria-label="Головна навігація">
+                <a href="#why" data-i="nav_why">Чому я</a>
+                <a href="#services" data-i="nav_services">Послуги</a>
+                <a href="#stack" data-i="nav_stack">Стек</a>
+                <a href="#cases" data-i="nav_cases">Кейси</a>
+                <a href="#contact" data-i="nav_contact">Контакти</a>
+            </nav>
+            <div class="hd-r">
+                <div class="lang" role="group" aria-label="Мова / Language"><button type="button" data-l="uk" class="a" aria-pressed="true">УКР</button><button type="button" data-l="en" aria-pressed="false">ENG</button></div>
+                <button type="button" class="pdfb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M4 20h16"/></svg><span data-i="pdf_btn">Завантажити PDF</span></button>
+                <button type="button" class="bur" id="bur" aria-expanded="false" aria-controls="mnav" aria-label="Відкрити меню"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </header>
+
+    <div class="mnav" id="mnav" aria-hidden="true">
+        <nav data-ia="nav_aria" aria-label="Головна навігація">
+            <a href="#why" style="--i:0"><small>01</small><span data-i="nav_why">Чому я</span></a>
+            <a href="#services" style="--i:1"><small>02</small><span data-i="nav_services">Послуги</span></a>
+            <a href="#stack" style="--i:2"><small>03</small><span data-i="nav_stack">Стек</span></a>
+            <a href="#cases" style="--i:3"><small>04</small><span data-i="nav_cases">Кейси</span></a>
+            <a href="#contact" style="--i:4"><small>05</small><span data-i="nav_contact">Контакти</span></a>
+        </nav>
+        <div class="mf">
+            <div class="mrow">
+                <div class="lang" role="group" aria-label="Мова / Language"><button type="button" data-l="uk" class="a" aria-pressed="true">УКР</button><button type="button" data-l="en" aria-pressed="false">ENG</button></div>
+                <button type="button" class="pdfb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M4 20h16"/></svg><span data-i="pdf_btn">Завантажити PDF</span></button>
+            </div>
+            <div class="msoc"><a href="https://instagram.com/seku.design_" target="_blank" rel="noopener">Instagram</a><a href="https://t.me/seku_design" target="_blank" rel="noopener">Telegram</a><a href="https://www.behance.net/sekudesign" target="_blank" rel="noopener">Behance</a></div>
+        </div>
+    </div>
+
+    <div class="md" id="pdfM" role="dialog" aria-modal="true" aria-labelledby="pdfT" aria-hidden="true">
+        <div class="md-bg" data-close></div>
+        <div class="md-box">
+            <button type="button" class="md-x" data-close data-ia="pdf_close" aria-label="Закрити"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+            <p class="k" data-i="pdf_k">(PDF)</p>
+            <h3 id="pdfT" data-i="pdf_title">Завантажити PDF?</h3>
+            <p class="md-d" data-i="pdf_desc">Портфоліо у форматі PDF українською мовою.</p>
+            <div class="md-file"><span class="ico">PDF</span><div><b id="pdfFile"></b><small id="pdfSz"></small></div></div>
+            <label for="pdfName" data-i="pdf_name">Назва файлу</label>
+            <div class="md-in"><input id="pdfName" type="text" maxlength="120" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="done"><span>.pdf</span></div>
+            <p class="md-e" id="pdfE" role="alert"></p>
+            <div class="md-act">
+                <button type="button" class="b2" data-close data-i="pdf_cancel">Скасувати</button>
+                <button type="button" class="b1" id="pdfGo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M4 20h16"/></svg><span data-i="pdf_go">Завантажити</span></button>
+            </div>
+        </div>
+    </div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+
+    <section class="lt hero" id="top">
+        <div class="w">
+            <p class="k kline">Figma · Elementor · WooCommerce · Custom-Code</p>
+            <h1><span class="ln"><span style="--d:.15s" data-i="h1_1">Від макета</span></span><span class="ln o"><span
+                        style="--d:.3s" data-i="h1_2">до запуску</span></span></h1>
+            <p class="lead rv" style="--d:.5s" data-i="lead">Web-розробник і дизайнер: збираю сайти та магазини на
+                WordPress. Одна людина, від Figma до живого проєкту.</p>
+            <div class="tags rv" style="--d:.65s"><span data-i="tag1">(Кузьмич Сергій)</span><span>(WordPress &amp;
+                    Frontend)</span><span data-i="tag3">(4+ роки досвіду)</span></div>
+            <h2 class="rv" id="why" data-i="why_h2">Чому зі мною <span class="o">просто</span></h2>
+            <div class="gs">
+                <div class="rv">
+                    <div class="nr">
+                        <p class="num cnt" data-to="4" data-suf="+">4+</p>
+                        <p class="k" data-i="st1_k">(роки досвіду)</p>
+                    </div>
+                    <p class="d" data-i="st1_d">У WordPress, Elementor і WooCommerce + навички з Webflow, OpenCart, та
+                        інші</p>
+                </div>
+                <div class="rv" style="--d:.1s">
+                    <div class="nr">
+                        <p class="num cnt" data-to="3">3</p>
+                        <p class="k" data-i="st2_k">(екрани)</p>
+                    </div>
+                    <p class="d" data-i="st2_d">Desktop, Tablet, Phone: верстка під кожен екран</p>
+                </div>
+                <div class="rv">
+                    <div class="nr">
+                        <p class="num cnt" data-to="24" data-suf="+">24+</p>
+                        <p class="k" data-i="st3_k">(інструментів)</p>
+                    </div>
+                    <p class="d">Figma, Elementor, WooCommerce, ACF, Polylang, Rank Math SEO, Custom Code</p>
+                </div>
+                <div class="rv" style="--d:.1s">
+                    <div class="nr">
+                        <p class="num cnt" data-to="1">1</p>
+                        <p class="k" data-i="st4_k">(людина)</p>
+                    </div>
+                    <p class="d" data-i="st4_d">Від макета до запуску, без розриву між дизайном і кодом</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="dk val" id="services">
+        <div class="w">
+            <h2 class="rv" data-i="val_h2">Один спеціаліст<br><span class="o">замість трьох</span></h2>
+            <div class="g3">
+                <div class="card rv">
+                    <p class="n">01</p>
+                    <h3 data-i="v1_h">Читаю макет як дизайнер</h3>
+                    <p data-i="v1_p">Бачу сітку, типографіку й відступи, тому в коді нічого не «пливе».</p>
+                </div>
+                <div class="card rv" style="--d:.1s">
+                    <p class="n">02</p>
+                    <h3 data-i="v2_h">Збираю як розробник</h3>
+                    <p data-i="v2_p">Elementor, WooCommerce, хуки, PHP і JS там, де плагінів мало.</p>
+                </div>
+                <div class="card rv" style="--d:.2s">
+                    <p class="n">03</p>
+                    <h3 data-i="v3_h">Запускаю до кінця</h3>
+                    <p data-i="v3_p">Хостинг, домени, швидкість завантаження й базове SEO.</p>
+                </div>
+            </div>
+            <hr>
+            <div class="g2c">
+                <div class="card rv">
+                    <p class="k" data-i="coop_k">(Формати співпраці)</p>
+                    <h3 data-i="coop_h">Як ми можемо працювати</h3>
+                    <ul>
+                        <li data-i="coop_1">Розробка сайтів та інтернет-магазинів «під ключ» (від Figma до запуску)</li>
+                        <li data-i="coop_2">Адаптивна верстка макетів з Figma на WordPress / Elementor / WooCommerce
+                        </li>
+                        <li data-i="coop_3">Доробка існуючих сайтів: AJAX-фільтри, імпорт товарів, інтеграція API,
+                            мультимовність</li>
+                        <li data-i="coop_4">Віддалена співпраця в команді або проєктна робота</li>
+                    </ul>
+                </div>
+                <div class="card rv" style="--d:.1s">
+                    <p class="k" data-i="vec_k">(Вектор розвитку)</p>
+                    <h3 data-i="vec_h">Чесно про стек і ріст</h3>
+                    <p data-i="vec_p">Основний продакшн веду на WordPress + Elementor + перевірені плагіни, посилюючи їх
+                        кастомним кодом на PHP/JS. Паралельно поглиблюю розробку власних кастомних тем на WordPress, щоб
+                        ще глибше контролювати архітектуру та швидкість.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="lt stack" id="stack">
+        <div class="w">
+            <h2 class="rv" data-i="stk_h2">Стек <span class="o">у відсотках</span></h2>
+            <div class="g2 sk">
+                <div class="rv">
+                    <div class="sh"><span data-i="stk_1">Figma / дизайн</span><b class="cnt" data-to="85"
+                            data-suf="%">85%</b></div>
+                    <div class="tr">
+                        <div class="fl" style="--v:85%"></div>
+                    </div>
+                </div>
+                <div class="rv" style="--d:.08s">
+                    <div class="sh"><span>WordPress + Elementor</span><b class="cnt" data-to="90" data-suf="%">90%</b>
+                    </div>
+                    <div class="tr">
+                        <div class="fl" style="--v:90%;--d:.08s"></div>
+                    </div>
+                </div>
+                <div class="rv" style="--d:.16s">
+                    <div class="sh"><span>WooCommerce</span><b class="cnt" data-to="85" data-suf="%">85%</b></div>
+                    <div class="tr">
+                        <div class="fl" style="--v:85%;--d:.16s"></div>
+                    </div>
+                </div>
+                <div class="rv" style="--d:.24s">
+                    <div class="sh"><span>HTML · CSS · JS</span><b class="cnt" data-to="75" data-suf="%">75%</b></div>
+                    <div class="tr">
+                        <div class="fl" style="--v:75%;--d:.24s"></div>
+                    </div>
+                </div>
+                <div class="rv" style="--d:.32s">
+                    <div class="sh"><span data-i="stk_5">AI-воркфлоу</span><b class="cnt" data-to="85"
+                            data-suf="%">85%</b></div>
+                    <div class="tr">
+                        <div class="fl" style="--v:85%;--d:.32s"></div>
+                    </div>
+                </div>
+                <div class="rv" style="--d:.4s">
+                    <div class="sh"><span>PHP · MySQL</span><b class="cnt" data-to="65" data-suf="%">65%</b></div>
+                    <div class="tr">
+                        <div class="fl" style="--v:65%;--d:.4s"></div>
+                    </div>
+                </div>
+            </div>
+            <p class="k rv" data-i="stk_note">(Завжди є куди зростати в навичках)</p>
+        </div>
+    </section>
+
+    <section class="dk case" id="cases">
+        <div class="w">
+            <div class="cg" style="--rw:499px;--gp:2.4%;--hs:clamp(40px,6.9vw,88px)">
+                <div class="cl">
+                    <p class="k rv" data-i="c1_k">(Кейс 01 · WooCommerce)</p>
+                    <h2 class="rv" data-i="c1_h">Каталог,<br>що <span class="o">швидко<br>шукається</span></h2>
+                    <p class="big cnt rv" data-to="88" data-suf="%">88%</p>
+                    <p class="cap rv" data-i="c1_cap">Всіх замовлень через фільтри товару</p>
+                    <p class="st rv" data-i="c1_st">−40% час завантаження каталогу<br>+25% конверсія з фільтра в
+                        кошик<br>+6000 товарів завантажено масовим імпортом</p>
+                </div>
+                <div class="shots">
+                    <button class="shot rv" type="button" data-cap="Кейс 01 · WooCommerce — каталог із фільтром"
+                        data-cap-i="c1_s1"><img alt="Каталог товарів WooCommerce з AJAX-фільтром" data-alt-i="c1_a1"
+                            src="assets/img/case-01-catalog.jpg"
+                            width="997" height="809" decoding="async" loading="lazy"></button>
+                    <button class="shot rv" type="button" data-cap="Кейс 01 · WooCommerce — картка товару"
+                        data-cap-i="c1_s2"><img alt="Кастомна картка товару WooCommerce" data-alt-i="c1_a2"
+                            src="assets/img/case-01-product-card.jpg"
+                            width="1116" height="796" decoding="async" loading="lazy"></button>
+                </div>
+            </div>
+            <div class="g3">
+                <div class="card rv">
+                    <p class="k" data-i="lbl_task">(Задача)</p>
+                    <p data-i="c1_t">Каталог із фільтрацією, імпортом і зручною карткою товару.</p>
+                </div>
+                <div class="card rv" style="--d:.1s">
+                    <p class="k" data-i="lbl_did">(Що зробив)</p>
+                    <p data-i="c1_d">AJAX-фільтр, масовий імпорт товарів, кастомні картки.</p>
+                </div>
+                <div class="card rv" style="--d:.2s">
+                    <p class="k" data-i="lbl_res">(Результат)</p>
+                    <p data-i="c1_r">Покупець знаходить товар без перезавантаження сторінки.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="lt case">
+        <div class="w">
+            <div class="cg" style="--rw:650px;--gp:6.2%;--hs:clamp(36px,5.5vw,70px);--bs:clamp(80px,11.8vw,150px)">
+                <div class="cl">
+                    <p class="k rv" data-i="c2_k">(Кейс 02 · API та інструменти)</p>
+                    <h2 class="rv" data-i="c2_h">Інтеграції<br>та <span class="o">власні<br>сервіси</span></h2>
+                    <p class="big cnt rv" data-to="62" data-pre="+" data-suf="%">+62%</p>
+                    <p class="cap rv" data-i="c2_cap">Відвідувань через сервіси перевірки</p>
+                    <p class="st rv" data-i="c2_st">4 зовнішні API підключено<br>5 мов на сайті (Polylang)<br>Сайт
+                        збирає заявки без нашої участі, завдяки автоматизації</p>
+                </div>
+                <div class="shots">
+                    <button class="shot rv" type="button" data-cap="Кейс 02 · API — перевірка USDC-гаманця"
+                        data-cap-i="c2_s1"><img alt="Сервіс перевірки гаманця USDC" data-alt-i="c2_a1"
+                            src="assets/img/case-02-usdc-check.jpg"
+                            width="1919" height="953" decoding="async" loading="lazy"></button>
+                    <button class="shot rv" type="button" data-cap="Кейс 02 · API — статус заявки FTX"
+                        data-cap-i="c2_s2"><img alt="Сторінка перевірки статусу заявки FTX" data-alt-i="c2_a2"
+                            src="assets/img/case-02-ftx-claim.jpg"
+                            width="1910" height="956" decoding="async" loading="lazy"></button>
+                </div>
+            </div>
+            <div class="g3">
+                <div class="card rv">
+                    <p class="k" data-i="lbl_task">(Задача)</p>
+                    <p data-i="c2_t">Підключити зовнішні API й зібрати багатомовний сайт.</p>
+                </div>
+                <div class="card rv" style="--d:.1s">
+                    <p class="k" data-i="lbl_did">(Що зробив)</p>
+                    <p data-i="c2_d">Сервіси перевірки гаманців, Polylang, навігація й структура.</p>
+                </div>
+                <div class="card rv" style="--d:.2s">
+                    <p class="k" data-i="lbl_res">(Результат)</p>
+                    <p data-i="c2_r">Швидка перевірка гаманця, інструкції, форма зв’язку, 5 мов сайту.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="dk case">
+        <div class="w">
+            <div class="cg" style="--rw:620px;--gp:-20%;--hs:clamp(40px,6.9vw,88px)">
+                <div class="cl">
+                    <p class="k rv" data-i="c3_k">(Кейс 03 · News · WooCommerce)</p>
+                    <h2 class="rv" data-i="c3_h">Новинний<br>блог<br><span class="o">Зручний<br>читачу</span></h2>
+                    <p class="big cnt rv" data-to="91" data-suf="%">91%</p>
+                    <p class="cap rv" data-i="c3_cap">Продуктивність сторінки</p>
+                    <p class="st rv" data-i="c3_st">2 мови на сайті (Polylang)<br>+90% переходів по темах<br>Можливість
+                        зручно заповнювати статті</p>
+                </div>
+                <div class="shots">
+                    <button class="shot rv" type="button" data-cap="Кейс 03 · Новинний блог — головна"
+                        data-cap-i="c3_s1"><img alt="Головна сторінка новинного блогу" data-alt-i="c3_a1"
+                            src="assets/img/case-03-news-home.jpg"
+                            width="1307" height="963" decoding="async" loading="lazy"></button>
+                    <button class="shot rv" type="button" data-cap="Кейс 03 · Новинний блог — сторінка статті"
+                        data-cap-i="c3_s2"><img alt="Сторінка статті новинного блогу" data-alt-i="c3_a2"
+                            src="assets/img/case-03-news-article.jpg"
+                            width="1419" height="961" decoding="async" loading="lazy"></button>
+                </div>
+            </div>
+            <div class="g3">
+                <div class="card rv">
+                    <p class="k" data-i="lbl_task">(Задача)</p>
+                    <p data-i="c3_t">Каталог, цитати, теги, популярні імена, зручна сторінка новин.</p>
+                </div>
+                <div class="card rv" style="--d:.1s">
+                    <p class="k" data-i="lbl_did">(Що зробив)</p>
+                    <p data-i="c3_d">Пошук, зручна публікація новин, синхронізація тегів, міток, категорій.</p>
+                </div>
+                <div class="card rv" style="--d:.2s">
+                    <p class="k" data-i="lbl_res">(Результат)</p>
+                    <p data-i="c3_r">Читач бачить свіжі новини, зручний пошук по темах, сторінка статті.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="lt case">
+        <div class="w">
+            <div class="cg" style="--rw:600px;--gp:3.1%;--hs:clamp(40px,6.9vw,88px)">
+                <div class="cl">
+                    <p class="k rv" data-i="c4_k">(Кейс 04 · Меню · Google API · WooCommerce)</p>
+                    <h2 class="rv" data-i="c4_h">Власна<br>доставка<br><span class="o">+API Google<br>Maps</span></h2>
+                    <p class="big cnt rv" data-to="78" data-suf="%">78%</p>
+                    <p class="cap rv" data-i="c4_cap">Збільшились продажі страв через доставку</p>
+                    <p class="st rv" data-i="c4_st">4 API Google підключено<br>5 хвилин на оновлення страв<br>Кошик та
+                        прорахунок доставки</p>
+                </div>
+                <div class="shots">
+                    <button class="shot rv" type="button" data-cap="Кейс 04 · Власна доставка — меню страв"
+                        data-cap-i="c4_s1"><img alt="Меню страв із категоріями" data-alt-i="c4_a1"
+                            src="assets/img/case-04-menu.jpg"
+                            width="1558" height="964" decoding="async" loading="lazy"></button>
+                    <button class="shot rv" type="button" data-cap="Кейс 04 · Власна доставка — оформлення замовлення"
+                        data-cap-i="c4_s2"><img alt="Сторінка оформлення замовлення з доставкою" data-alt-i="c4_a2"
+                            src="assets/img/case-04-checkout.jpg"
+                            width="1547" height="848" decoding="async" loading="lazy"></button>
+                </div>
+            </div>
+            <div class="g3">
+                <div class="card rv">
+                    <p class="k" data-i="lbl_task">(Задача)</p>
+                    <p data-i="c4_t">Зрозуміле меню страв по категоріям, та функціонал доставки по зонах.</p>
+                </div>
+                <div class="card rv" style="--d:.1s">
+                    <p class="k" data-i="lbl_did">(Що зробив)</p>
+                    <p data-i="c4_d">Підключив Google API для адреси та доставки, часи роботи та замовлень.</p>
+                </div>
+                <div class="card rv" style="--d:.2s">
+                    <p class="k" data-i="lbl_res">(Результат)</p>
+                    <p data-i="c4_r">Меню з швидким кошиком, та прорахунок вартості від - до будинку.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="dk case">
+        <div class="w">
+            <div class="cg" style="--rw:559px;--gp:3.2%;--hs:clamp(40px,6.9vw,88px)">
+                <div class="cl">
+                    <p class="k rv" data-i="c5_k">(Кейс 05 · Beauty · WooCommerce · Book now)</p>
+                    <h2 class="rv" data-i="c5_h">Салон<br>краси<br><span class="o">запис<br>продукти</span></h2>
+                    <p class="big cnt rv" data-to="87" data-suf="%">87%</p>
+                    <p class="cap rv" data-i="c5_cap">Збільшились онлайн записи</p>
+                    <p class="st rv" data-i="c5_st">3+ мови на сайті (Polylang)<br>90+ продуктів бренду<br>Зручне
+                        бронювання до майстра</p>
+                </div>
+                <div class="shots">
+                    <button class="shot rv" type="button" data-cap="Кейс 05 · Салон краси — прайс послуг"
+                        data-cap-i="c5_s1"><img alt="Сторінка послуг салону краси" data-alt-i="c5_a1"
+                            src="assets/img/case-05-services.jpg"
+                            width="1069" height="810" decoding="async" loading="lazy"></button>
+                    <button class="shot rv" type="button" data-cap="Кейс 05 · Салон краси — картка продукту"
+                        data-cap-i="c5_s2"><img alt="Картка продукту бренду салону" data-alt-i="c5_a2"
+                            src="assets/img/case-05-product.jpg"
+                            width="1068" height="621" decoding="async" loading="lazy"></button>
+                </div>
+            </div>
+            <div class="g3">
+                <div class="card rv">
+                    <p class="k" data-i="lbl_task">(Задача)</p>
+                    <p data-i="c5_t">Запис до майстра онлайн, продаж продуктів через, збільшення залученості</p>
+                </div>
+                <div class="card rv" style="--d:.1s">
+                    <p class="k" data-i="lbl_did">(Що зробив)</p>
+                    <p data-i="c5_d">Картка продукту, прайс послуг, запис на послугу до майстра</p>
+                </div>
+                <div class="card rv" style="--d:.2s">
+                    <p class="k" data-i="lbl_res">(Результат)</p>
+                    <p data-i="c5_r">Витриманий бренд салону, збільшення нових клієнтів, зручне бронювання послуг</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="lt case">
+        <div class="w">
+            <div class="cg" style="--rw:600px;--gp:-3.8%;--hs:clamp(34px,5.3vw,68px)">
+                <div class="cl">
+                    <p class="k rv" data-i="c6_k">(Кейс 06 · WordPress · Lead form)</p>
+                    <h2 class="rv" data-i="c6_h">Сучасні<br>будинки<br><span class="o">залучення<br>інвесторів</span>
+                    </h2>
+                    <p class="big cnt rv" data-to="99" data-suf="%">99%</p>
+                    <p class="cap rv" data-i="c6_cap">Продуктивність сторінки</p>
+                    <p class="st rv" data-i="c6_st">97% SEO оптимізації (Rank Math SEO)<br>7+ кейсів на сторінці з
+                        додаванням нових<br>Презентації проєкту для інвесторів</p>
+                </div>
+                <div class="shots">
+                    <button class="shot rv" type="button" data-cap="Кейс 06 · Сучасні будинки — головний екран"
+                        data-cap-i="c6_s1"><img alt="Головний екран сайту Silva Form" data-alt-i="c6_a1"
+                            src="assets/img/case-06-hero.jpg"
+                            width="965" height="708" decoding="async" loading="lazy"></button>
+                    <button class="shot rv" type="button" data-cap="Кейс 06 · Сучасні будинки — кейси клієнтів"
+                        data-cap-i="c6_s2"><img alt="Блок із кейсами клієнтів" data-alt-i="c6_a2"
+                            src="assets/img/case-06-clients.jpg"
+                            width="864" height="700" decoding="async" loading="lazy"></button>
+                </div>
+            </div>
+            <div class="g3">
+                <div class="card rv">
+                    <p class="k" data-i="lbl_task">(Задача)</p>
+                    <p data-i="c6_t">Залучення інвесторів для будування сучасних будинків, з кейсами.</p>
+                </div>
+                <div class="card rv" style="--d:.1s">
+                    <p class="k" data-i="lbl_did">(Що зробив)</p>
+                    <p data-i="c6_d">Сучасний дизайн сайту з простою лід формою, та структурними сторінками.</p>
+                </div>
+                <div class="card rv" style="--d:.2s">
+                    <p class="k" data-i="lbl_res">(Результат)</p>
+                    <p data-i="c6_r">Структура для інвестора від ознайомлення до заповнення форми.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta" id="contact">
+        <div class="w">
+            <p class="k rv" data-i="cta_k">(Безкоштовно)</p>
+            <h1 class="rv" data-i="cta_h">Дам <span class="wh">три</span> поради до вашого сайту</h1>
+            <p class="lead rv" data-i="cta_p">Надішліть посилання на сайт або макет у Figma, і я підкажу, що покращити в
+                адаптиві, швидкості та структурі.</p>
+            <div class="cg3">
+                <a class="ct rv" href="https://instagram.com/seku.design_" target="_blank" rel="noopener"><span
+                        class="k">(Instagram)</span><b>seku.design_</b></a>
+                <a class="ct rv" style="--d:.1s" href="https://t.me/seku_design" target="_blank" rel="noopener"><span
+                        class="k">(Telegram)</span><b>seku_design</b></a>
+                <a class="ct rv" style="--d:.2s" href="https://www.behance.net/sekudesign" target="_blank"
+                    rel="noopener"><span class="k">(Behance)</span><b>behance.net</b></a>
+            </div>
+        </div>
+    </section>
+    <footer data-i="foot">© <b>SEKU.DESIGN</b> (Кузьмич Сергій)</footer>
+
+    <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Медіагалерея" aria-hidden="true">
+        <div class="lb-top"><span class="cp" id="lbCap"></span><span class="ct2" id="lbCnt"></span><button type="button"
+                id="lbX" aria-label="Закрити"><svg viewBox="0 0 24 24">
+                    <path d="M6 6l12 12M18 6L6 18" />
+                </svg></button></div>
+        <div class="lb-main">
+            <button type="button" class="lb-nav p" id="lbP" aria-label="Попереднє"><svg viewBox="0 0 24 24">
+                    <path d="M15 5l-7 7 7 7" />
+                </svg></button>
+            <div class="lb-st" id="lbSt"><img id="lbImg" alt=""></div>
+            <button type="button" class="lb-nav nx" id="lbN" aria-label="Наступне"><svg viewBox="0 0 24 24">
+                    <path d="M9 5l7 7-7 7" />
+                </svg></button>
+        </div>
+        <div class="lb-th" id="lbTh"></div>
+    </div>
+
+    <script src="js/i18n.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
