@@ -214,18 +214,18 @@
             '<li><span>Carousel up to 3 slides</span><b>$16</b></li>' +
             '<li><span>Carousel 4–8 slides</span><b>$22</b></li>' +
             '<li><span>Extra slide in carousel</span><b>$3</b></li>' +
-            '<li><span>Animated creative</span><b>$19</b></li>' +
-            '<li><span>Video editing</span><b>$19</b></li>' +
+            '<li><span>Animated creative</span><b>$23</b></li>' +
+            '<li><span>Video editing</span><b>$28</b></li>' +
             '<li><span>Product cover</span><b>$10</b></li>' +
             '<li><span>Covers for up to 10 products</span><b>$56</b></li>' +
             '<li><span>Infographics up to 5 slides</span><b>$34</b></li>' +
             '<li><span>Infographics up to 10 slides</span><b>$60</b></li>' +
             '<li><span>Extra slide after 10</span><b>$6</b></li>' +
-            '<li><span>Presentation / proposal up to 10 slides</span><b>$27</b></li>' +
-            '<li><span>Presentation / proposal up to 20 slides</span><b>$71</b></li>' +
+            '<li><span>Presentation / proposal up to 10 slides</span><b>$34</b></li>' +
+            '<li><span>Presentation / proposal up to 20 slides</span><b>$78</b></li>' +
             '<li><span>Extra presentation slide</span><b>$4</b></li>' +
             '<li><span>Premium presentation with infographics & strategy</span><b>$153</b></li>' +
-            '<li><span>Full concept + commercial proposal</span><b>$80</b></li>'
+            '<li><span>Full concept + commercial proposal</span><b>$102</b></li>'
     };
 
     function T(k) {
