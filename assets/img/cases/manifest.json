@@ -1,0 +1,90 @@
+{
+  "case-01": [
+    "assets/img/cases/case-01/cover.webp",
+    "assets/img/cases/case-01/01-home.webp",
+    "assets/img/cases/case-01/02-delivery.webp",
+    "assets/img/cases/case-01/03-catalog.webp",
+    "assets/img/cases/case-01/04-product.webp",
+    "assets/img/cases/case-01/05-product.webp"
+  
+  ],
+  "case-02": [
+    "assets/img/cases/case-02/cover.webp",
+    "assets/img/cases/case-02/01-usdc-check.webp",
+    "assets/img/cases/case-02/02-crypto.webp",
+    "assets/img/cases/case-02/03-menu.webp",
+    "assets/img/cases/case-02/04-news.webp",
+    "assets/img/cases/case-02/05-news.webp"
+  ],
+  "case-03": [
+    "assets/img/cases/case-03/cover.webp",
+    "assets/img/cases/case-03/01-news.webp",
+    "assets/img/cases/case-03/02-news.webp",
+    "assets/img/cases/case-03/03-news.webp",
+    "assets/img/cases/case-03/04-mobile.webp"
+  ],
+  "case-04": [
+    "assets/img/cases/case-04/cover.webp",
+    "assets/img/cases/case-04/01-home.webp",
+    "assets/img/cases/case-04/02-del.webp",
+    "assets/img/cases/case-04/03-menu.webp",
+    "assets/img/cases/case-04/04-checkout.webp",
+    "assets/img/cases/case-04/05-book.webp",
+    "assets/img/cases/case-04/06-mobile.webp"
+  ],
+  "case-05": [
+    "assets/img/cases/case-05/cover.webp",
+    "assets/img/cases/case-05/01-cov.webp",
+    "assets/img/cases/case-05/02-menu.webp",
+    "assets/img/cases/case-05/03-bascet.webp",
+    "assets/img/cases/case-05/04-service.webp",
+    "assets/img/cases/case-05/05-price.webp",
+    "assets/img/cases/case-05/06-mobile.webp"
+  ],
+  "case-06": [
+    "assets/img/cases/case-06/cover.webp",
+    "assets/img/cases/case-06/01-silva.webp",
+    "assets/img/cases/case-06/02-silva.webp",
+    "assets/img/cases/case-06/03-silva.webp",
+    "assets/img/cases/case-06/04-silva.webp",
+    "assets/img/cases/case-06/05-silva.webp"
+  ],
+  "creo-infographics": [
+    "assets/img/creo/infographics/cover.webp",
+    "assets/img/creo/infographics/01.webp",
+    "assets/img/creo/infographics/02.webp",
+    "assets/img/creo/infographics/03.webp"
+  ],
+  "creo-presentation": [
+    "assets/img/creo/presentation/cover.webp",
+    "assets/img/creo/presentation/01.webp",
+    "assets/img/creo/presentation/02.webp",
+    "assets/img/creo/presentation/03.webp",
+    "assets/img/creo/presentation/04.webp",
+    "assets/img/creo/presentation/05.webp",
+    "assets/img/creo/presentation/06.webp",
+    "assets/img/creo/presentation/07.webp",
+    "assets/img/creo/presentation/08.webp",
+    "assets/img/creo/presentation/09.webp",
+    "assets/img/creo/presentation/10.webp",
+    "assets/img/creo/presentation/11.webp"
+  ],
+  "creo-social": [
+    "assets/img/creo/social/cover.webp",
+    "assets/img/creo/social/02.webp",
+    "assets/img/creo/social/03.webp",
+    "assets/img/creo/social/04.webp",
+    "assets/img/creo/social/05.webp",
+    "assets/img/creo/social/06.webp",
+    "assets/img/creo/social/07.webp",
+    "assets/img/creo/social/08.webp",
+    "assets/img/creo/social/09.webp",
+    
+    "assets/img/creo/social/11.webp",
+    "assets/img/creo/social/12.webp",
+    "assets/img/creo/social/13.webp",
+   
+    "assets/img/creo/social/15.webp",
+    "assets/img/creo/social/16.webp"
+  ]
+}
