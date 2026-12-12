@@ -670,7 +670,7 @@ hr {
 
 
 .mode-btn {
-    display: inline-flex;
+    display: none;
     align-items: center;
     justify-content: center;
     text-decoration: none;
@@ -1098,8 +1098,7 @@ body.nos {
 }
 
 @media (max-width:600px) {
-    .mode-btn {
-    display: none;}
+   
     
     .hero {
         padding-top: 28px
