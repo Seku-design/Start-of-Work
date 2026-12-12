@@ -1098,6 +1098,9 @@ body.nos {
 }
 
 @media (max-width:600px) {
+    .mode-btn {
+    display: none;}
+    
     .hero {
         padding-top: 28px
     }
