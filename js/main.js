@@ -45,14 +45,14 @@
 
     var RATE = 45.2543;
     var devPriceItems = [
-        { cat_uk: 'Веб-дизайн · Landing Page', cat_en: 'Web Design · Landing Page', desc_uk: 'Промосторінка 6–7 блоків, адаптив', desc_en: 'Promo page (6–7 blocks), responsive layout', uah: 7500 },
-        { cat_uk: 'Веб-дизайн · Корпоративний сайт', cat_en: 'Web Design · Corporate Website', desc_uk: 'Головна + до 5 сторінок', desc_en: 'Home + up to 5 pages', uah: 12000 },
-        { cat_uk: 'Веб-дизайн · Інтернет-магазин', cat_en: 'Web Design · E-Commerce UI', desc_uk: 'Каталог, картка товару, кошик, 8+ сторінок', desc_en: 'Catalog, product card, cart, 8+ pages', uah: 17000 },
-        { cat_uk: 'Редизайн · Оновлення лендингу', cat_en: 'Redesign · Landing Refresh', desc_uk: 'Структура, візуал, UX (7–10 блоків)', desc_en: 'Structure, visuals, UX (7–10 blocks)', uah: 6000 },
-        { cat_uk: 'Редизайн · Сайт / Інтернет-магазин', cat_en: 'Redesign · Website / E-Commerce', desc_uk: 'Оновлення поточного сайту або магазину', desc_en: 'Refresh of existing site or online store', uah: 10000 },
-        { cat_uk: 'Розробка · Landing Page / WordPress', cat_en: 'Development · Landing / WordPress', desc_uk: 'Верстка та налаштування на WordPress', desc_en: 'Build & setup on WordPress', uah: 7000 },
-        { cat_uk: 'Розробка · Інтернет-магазин', cat_en: 'Development · E-Commerce Store', desc_uk: 'WooCommerce / каталог / кошик / оплата', desc_en: 'WooCommerce / catalog / cart / checkout', uah: 17000 },
-        { cat_uk: 'Під ключ · Landing / Сайт / Магазин', cat_en: 'Turnkey · Landing / Site / Store', desc_uk: 'Від концепції та дизайну до запуску', desc_en: 'From concept & design to live launch', uah: 15000 }
+        { cat_uk: 'Веб-дизайн · Landing Page', cat_en: 'Web Design · Landing Page', desc_uk: 'Промосторінка 6–7 блоків, адаптив', desc_en: 'Promo page (6–7 blocks), responsive layout', uah: 9900 },
+        { cat_uk: 'Веб-дизайн · Корпоративний сайт', cat_en: 'Web Design · Corporate Website', desc_uk: 'Головна + до 5 сторінок', desc_en: 'Home + up to 5 pages', uah: 14000 },
+        { cat_uk: 'Веб-дизайн · Інтернет-магазин', cat_en: 'Web Design · E-Commerce UI', desc_uk: 'Каталог, картка товару, кошик, 8+ сторінок', desc_en: 'Catalog, product card, cart, 8+ pages', uah: 18000 },
+        { cat_uk: 'Редизайн · Оновлення лендингу', cat_en: 'Redesign · Landing Refresh', desc_uk: 'Структура, візуал, UX (7–10 блоків)', desc_en: 'Structure, visuals, UX (7–10 blocks)', uah: 12000 },
+        { cat_uk: 'Редизайн · Сайт / Інтернет-магазин', cat_en: 'Redesign · Website / E-Commerce', desc_uk: 'Оновлення поточного сайту або магазину', desc_en: 'Refresh of existing site or online store', uah: 18000 },
+        { cat_uk: 'Розробка · Landing Page / WordPress', cat_en: 'Development · Landing / WordPress', desc_uk: 'Верстка та налаштування на WordPress', desc_en: 'Build & setup on WordPress', uah: 9900 },
+        { cat_uk: 'Розробка · Інтернет-магазин', cat_en: 'Development · E-Commerce Store', desc_uk: 'WooCommerce / каталог / кошик / оплата', desc_en: 'WooCommerce / catalog / cart / checkout', uah: 27000 },
+        { cat_uk: 'Під ключ · Landing / Сайт / Магазин', cat_en: 'Turnkey · Landing / Site / Store', desc_uk: 'Від концепції та дизайну до запуску', desc_en: 'From concept & design to live launch', uah: 18000 }
     ];
 
     function fmtUah(n) {
