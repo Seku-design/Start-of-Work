@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>CREO — Креативний дизайн від SEKU.DESIGN</title>
+    <meta name="theme-color" content="#FBF8F3">
+    <meta name="description" content="Рекламні креативи, презентації та товарна інфографіка для брендів і бізнесу. Портфоліо CREO від SEKU.DESIGN.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600..800&family=Inter:wght@400..700&display=swap" rel="stylesheet">
+    <script>document.documentElement.classList.add("js")</script>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/creo.css">
+</head>
+
+<body class="creo-page">
+
+    <header class="hd" id="hd">
+        <div class="hd-in">
+            <a class="brand" href="index.html#top" data-ta="home_aria" aria-label="На головну сторінку"><img src="assets/logo.svg" width="153" height="34" alt="Seku_Design"></a>
+            <nav class="nav" data-ta="nav_aria" aria-label="Головна навігація">
+                <a href="#top" data-t="creo_nav_top">Головна</a>
+                <a href="#approach" data-t="creo_nav_approach">Підхід</a>
+                <a href="#work" data-t="creo_nav_work">Проєкти</a>
+                <a href="#pricing" data-t="creo_nav_pricing">Ціни</a>
+                <a href="#contact" data-t="creo_nav_contact">Контакти</a>
+            </nav>
+            <div class="hd-r">
+                <a class="mode-btn" href="index.html" data-t="to_web">На Веб</a>
+                <div class="lang" role="group" aria-label="Мова / Language">
+                    <button type="button" data-lang="uk" class="a" aria-pressed="true">УКР</button>
+                    <button type="button" data-lang="en" aria-pressed="false">ENG</button>
+                </div>
+                <button type="button" class="pdfb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M4 20h16"/></svg><span data-t="pdf_btn">Завантажити PDF</span></button>
+                <button type="button" class="bur" id="bur" aria-expanded="false" aria-controls="mnav" aria-label="Відкрити меню"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </header>
+
+    <div class="mnav" id="mnav" aria-hidden="true">
+        <nav data-ta="nav_aria" aria-label="Головна навігація">
+            <a href="#top" style="--i:0"><small>01</small><span data-t="creo_nav_top">Головна</span></a>
+            <a href="#approach" style="--i:1"><small>02</small><span data-t="creo_nav_approach">Підхід</span></a>
+            <a href="#work" style="--i:2"><small>03</small><span data-t="creo_nav_work">Проєкти</span></a>
+            <a href="#pricing" style="--i:3"><small>04</small><span data-t="creo_nav_pricing">Ціни</span></a>
+            <a href="#contact" style="--i:4"><small>05</small><span data-t="creo_nav_contact">Контакти</span></a>
+        </nav>
+        <div class="mf">
+            <a class="mode-btn m-mode-btn" href="index.html" data-t="to_web">На Веб</a>
+            <div class="mrow">
+                <div class="lang" role="group" aria-label="Мова / Language">
+                    <button type="button" data-lang="uk" class="a" aria-pressed="true">УКР</button>
+                    <button type="button" data-lang="en" aria-pressed="false">ENG</button>
+                </div>
+                <button type="button" class="pdfb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M4 20h16"/></svg><span data-t="pdf_btn">Завантажити PDF</span></button>
+            </div>
+            <div class="msoc">
+                <a href="https://instagram.com/seku.design_" target="_blank" rel="noopener">Instagram</a>
+                <a href="https://t.me/seku_design" target="_blank" rel="noopener">Telegram</a>
+                <a href="https://www.behance.net/sekudesign" target="_blank" rel="noopener">Behance</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="md" id="pdfM" role="dialog" aria-modal="true" aria-labelledby="pdfT" aria-hidden="true">
+        <div class="md-bg" data-close></div>
+        <div class="md-box">
+            <button type="button" class="md-x" data-close data-ta="pdf_close" aria-label="Закрити"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+            <p class="k" data-t="pdf_k">(PDF)</p>
+            <h3 id="pdfT" data-t="pdf_title">Завантажити PDF?</h3>
+            <p class="md-d" data-t="pdf_desc">Портфоліо у форматі PDF українською мовою.</p>
+            <div class="md-file"><span class="ico">PDF</span><div><b id="pdfFile"></b><small id="pdfSz"></small></div></div>
+            <label for="pdfName" data-t="pdf_name">Назва файлу</label>
+            <div class="md-in"><input id="pdfName" type="text" maxlength="120" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="done"><span>.pdf</span></div>
+            <p class="md-e" id="pdfE" role="alert"></p>
+            <div class="md-act">
+                <button type="button" class="b2" data-close data-t="pdf_cancel">Скасувати</button>
+                <button type="button" class="b1" id="pdfGo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M4 20h16"/></svg><span data-t="pdf_go">Завантажити</span></button>
+            </div>
+        </div>
+    </div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <main>
+        <section class="lt hero creo-hero" id="top">
+            <div class="w">
+                <p class="k kline" data-t="hero_k">(Creative direction · Visual communication)</p>
+                <div class="creo-hero-grid">
+                    <div>
+                        <h1>
+                            <span class="ln"><span style="--d:.15s" data-t="hero_h1a">Візуал, який</span></span>
+                            <span class="ln o"><span style="--d:.3s" data-t="hero_h1b">пояснює цінність</span></span>
+                        </h1>
+                        <p class="lead rv" style="--d:.45s" data-t="hero_p">Створюю дизайн, який допомагає бренду чітко донести пропозицію, привернути увагу потрібної аудиторії та послідовно представити продукт.</p>
+                        <div class="creo-actions rv" style="--d:.55s">
+                            
+                            <div class="hero-switcher" role="group" aria-label="Перемикач розділу портфоліо">
+                                <a class="sw-pill" href="index.html" data-t="sw_web">Веб-розробка</a>
+                                <a class="sw-pill is-active" href="creo.html" data-t="sw_creo">CREO дизайн</a>
+                            </div>
+                        </div>
+                       
+                    </div>
+                    <div class="creo-hero-art rv" style="--d:.25s">
+                        <div class="art-frame">
+                            <img src="assets/img/creo/social/cover.webp" alt="Добірка рекламних креативів для соціальних мереж">
+                            
+                        </div>
+                        <div class="art-stamp">IDEA<br>→ DESIGN<br>→ IMPACT</div>
+                    </div>
+                </div>
+                <div class="tags creo-meta rv" style="--d:.65s">
+                    <span data-t="meta_1">(75+ реалізованих проєктів)</span>
+                    <span data-t="meta_2">(Social · Editorial · Product)</span>
+                    <span data-t="meta_3">(Ukraine / Worldwide)</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="dk val creo-intro">
+            <div class="w">
+                <p class="k rv" data-t="intro_k">(Підхід)</p>
+                <h2 class="rv" data-t-html="intro_h">Дизайн починається<br>з <span class="o">завдання бізнесу</span></h2>
+                <p class="intro-copy rv" data-t="intro_p">Спочатку розбираюся, що саме потрібно донести аудиторії. Потім підбираю візуальну мову, структуру та формат, щоб повідомлення було зрозумілим у потрібному каналі.</p>
+                <hr>
+                <p class="k rv" data-t="process_k">(Як відбувається робота)</p>
+                <div class="g4-proc">
+                    <div class="card rv">
+                        <p class="n">01</p>
+                        <h3 data-t="step1_h">Контекст</h3>
+                        <p data-t="step1_p">Уточнюю ціль, аудиторію, канал комунікації та матеріали бренду.</p>
+                    </div>
+                    <div class="card rv" style="--d:.08s">
+                        <p class="n">02</p>
+                        <h3 data-t="step2_h">Концепція</h3>
+                        <p data-t="step2_p">Визначаю структуру, візуальний напрям і ключові акценти.</p>
+                    </div>
+                    <div class="card rv" style="--d:.16s">
+                        <p class="n">03</p>
+                        <h3 data-t="step3_h">Дизайн</h3>
+                        <p data-t="step3_p">Створюю макети та адаптую їх до потрібних форматів.</p>
+                    </div>
+                    <div class="card rv" style="--d:.24s">
+                        <p class="n">04</p>
+                        <h3 data-t="step4_h">Фіналізація</h3>
+                        <p data-t="step4_p">Перевіряю матеріали й передаю готові файли для використання.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="lt creo-work" id="work">
+            <div class="w">
+                <div class="section-head">
+                    <div>
+                        <p class="k rv" data-t="work_k">(Selected work)</p>
+                        <h2 class="rv" data-t-html="work_h">Три напрямки.<br><span class="o">Одна логіка — ясна подача.</span></h2>
+                    </div>
+                    <p class="section-note rv" data-t="work_p">Кожен формат вирішує конкретну комунікаційну задачу: від першого контакту до детального пояснення продукту.</p>
+                </div>
+
+                <article class="creo-case" data-creo-case="creo-social">
+                    <div class="case-top">
+                        <p class="k rv">(01 · Social Media)</p>
+                        <h3 class="rv" data-t-html="social_h">Креативи, які<br><span class="o">зупиняють увагу</span></h3>
+                        <p class="case-desc rv" data-t="social_p">Візуальна система для регулярної комунікації та рекламних кампаній. Підлаштовую композицію й акценти під аудиторію, формат і мету публікації.</p>
+                        <ul class="case-tags rv">
+                            <li>Posts &amp; carousels</li>
+                            <li>Stories &amp; covers</li>
+                            <li>Ad creatives</li>
+                            <li>Motion design</li>
+                            <li>Video editing</li>
+                        </ul>
+                    </div>
+                    <button class="shot case-image rv" type="button" data-gallery="creo-social">
+                        <img src="assets/img/creo/social/cover.webp" alt="Рекламні креативи, сторіз і візуали для брендів" decoding="async" loading="lazy">
+                        <span class="shot-badge" data-t="view_project">Переглянути добірку <b>↗</b></span>
+                    </button>
+                    <div class="case-foot">
+                        <span data-t="social_client">Агентства · експерти · нерухомість · fashion</span>
+                        <span data-t="social_scope">Концепція / дизайн / адаптації</span>
+                    </div>
+                </article>
+
+                <article class="creo-case reverse" data-creo-case="creo-presentation">
+                    <div class="case-top">
+                        <p class="k rv">(02 · Presentations &amp; Proposals)</p>
+                        <h3 class="rv" data-t-html="pres_h">Структура, що<br><span class="o">розкриває пропозицію</span></h3>
+                        <p class="case-desc rv" data-t="pres_p">Перетворюю великий обсяг інформації на послідовну історію: що ви пропонуєте, кому це підходить і чому варто розглянути співпрацю.</p>
+                        <ul class="case-tags rv">
+                            <li>Commercial proposals</li>
+                            <li>Business presentations</li>
+                            <li>Checklists</li>
+                            <li>Editorial layouts</li>
+                        </ul>
+                    </div>
+                    <button class="shot case-image rv" type="button" data-gallery="creo-presentation">
+                        <img src="assets/img/creo/presentation/cover.webp" alt="Комерційні пропозиції, чек-листи та бізнес-презентації" decoding="async" loading="lazy">
+                        <span class="shot-badge" data-t="view_project">Переглянути добірку <b>↗</b></span>
+                    </button>
+                    <div class="case-foot">
+                        <span data-t="pres_client">SMM · консалтинг · архітектура</span>
+                        <span data-t="pres_scope">Структура / візуальна концепція / верстка</span>
+                    </div>
+                </article>
+
+                <article class="creo-case" data-creo-case="creo-infographics">
+                    <div class="case-top">
+                        <p class="k rv">(03 · Product Infographics)</p>
+                        <h3 class="rv" data-t-html="info_h">Переваги продукту<br><span class="o">видно з першого погляду</span></h3>
+                        <p class="case-desc rv" data-t="info_p">Допомагаю покупцеві швидше зорієнтуватися в характеристиках, комплектації та відмінностях товару. Готую візуали для карток і маркетплейсів.</p>
+                        <ul class="case-tags rv">
+                            <li>Product covers</li>
+                            <li>Infographics</li>
+                            <li>Marketplace visuals</li>
+                            <li>Product series</li>
+                        </ul>
+                    </div>
+                    <button class="shot case-image rv" type="button" data-gallery="creo-infographics">
+                        <img src="assets/img/creo/infographics/cover.webp" alt="Товарна інфографіка та оформлення карток для маркетплейсів" decoding="async" loading="lazy">
+                        <span class="shot-badge" data-t="view_project">Переглянути добірку <b>↗</b></span>
+                    </button>
+                    <div class="case-foot">
+                        <span data-t="info_client">Prom · OLX · e-commerce</span>
+                        <span data-t="info_scope">Інформаційна архітектура / дизайн / адаптації</span>
+                    </div>
+                </article>
+
+                <details class="price-details rv">
+                    <summary><span data-t="price_summary">Орієнтири вартості</span> <span>+</span></summary>
+                    <div class="price-inner">
+                        <p data-t="price_note">Попередні орієнтири. Фінальна оцінка залежить від обсягу, складності та матеріалів.</p>
+                        <ul class="price-list" id="priceList">
+                            <li><span>Пост / обкладинка</span><b>500 ₴</b></li>
+                            <li><span>Історія</span><b>500 ₴</b></li>
+                            <li><span>Рекламний креатив з адаптаціями</span><b>700 ₴</b></li>
+                            <li><span>Карусель до 3 слайдів</span><b>700 ₴</b></li>
+                            <li><span>Карусель 4–8 слайдів</span><b>990 ₴</b></li>
+                            <li><span>Додатковий слайд у каруселі</span><b>100 ₴</b></li>
+                            <li><span>Анімований креатив</span><b>850 ₴</b></li>
+                            <li><span>Монтаж відео</span><b>850 ₴</b></li>
+                            <li><span>Обкладинка товару</span><b>450 ₴</b></li>
+                            <li><span>Обкладинки до 10 товарів</span><b>2 500 ₴</b></li>
+                            <li><span>Інфографіка до 5 слайдів</span><b>1 500 ₴</b></li>
+                            <li><span>Інфографіка до 10 слайдів</span><b>2 700 ₴</b></li>
+                            <li><span>Додатковий слайд після 10</span><b>250 ₴</b></li>
+                            <li><span>Презентація / КП до 10 слайдів</span><b>1 200 ₴</b></li>
+                            <li><span>Презентація / КП до 20 слайдів</span><b>3 200 ₴</b></li>
+                            <li><span>Додатковий слайд презентації</span><b>150 ₴</b></li>
+                            <li><span>Преміум-презентація з інфографікою та стратегією</span><b>6 900 ₴</b></li>
+                            <li><span>Повна концепція + презентація КП</span><b>3 600 ₴</b></li>
+                        </ul>
+                        <small data-t="price_rate">Для англійської версії використано довідковий курс 1 USD = 45.2543 UAH (11 Dec 2026); суми округлено в більший бік.</small>
+                    </div>
+                </details>
+            </div>
+        </section>
+
+        <section class="cta" id="contact">
+            <div class="w">
+                <p class="k rv" data-t="cta_k">(Обговоримо вашу задачу)</p>
+                <h1 class="rv" data-t-html="cta_h">Є ідея або продукт?<br><span class="wh">Знайдемо точну</span> форму подачі</h1>
+                <p class="lead rv" data-t="cta_p">Розкажіть, що потрібно донести аудиторії. Я запропоную формат і напрямок роботи після короткого обговорення.</p>
+                <div class="cg3">
+                    <a class="ct rv" href="https://instagram.com/seku.design_" target="_blank" rel="noopener"><span class="k">(Instagram)</span><b>seku.design_</b></a>
+                    <a class="ct rv" style="--d:.1s" href="https://t.me/seku_design" target="_blank" rel="noopener"><span class="k">(Telegram)</span><b>seku_design</b></a>
+                    <a class="ct rv" style="--d:.2s" href="https://www.behance.net/sekudesign" target="_blank" rel="noopener"><span class="k">(Behance)</span><b>behance.net</b></a>
+                </div>
+                <p class="back-link rv"><a href="index.html" data-t="back_home">← Повернутися до вебпортфоліо</a></p>
+            </div>
+        </section>
+    </main>
+
+    <footer>© <b>SEKU.DESIGN</b> · CREO · <span data-t="footer_note">Вартість залежить від задачі та обсягу робіт.</span></footer>
+
+    <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Медіагалерея" aria-hidden="true">
+        <div class="lb-top">
+            <span class="cp" id="lbCap"></span>
+            <span class="ct2" id="lbCnt"></span>
+            <button type="button" id="lbX" aria-label="Закрити"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" /></svg></button>
+        </div>
+        <div class="lb-main">
+            <button type="button" class="lb-nav p" id="lbP" aria-label="Попереднє"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" /></svg></button>
+            <div class="lb-st" id="lbSt"><img id="lbImg" alt=""></div>
+            <button type="button" class="lb-nav nx" id="lbN" aria-label="Наступне"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" /></svg></button>
+        </div>
+        <div class="lb-th" id="lbTh"></div>
+    </div>
+
+    <script src="js/cases-loader.js"></script>
+    <script src="js/motion.js"></script>
+    <script src="js/creo.js"></script>
+</body>
+
+</html>
