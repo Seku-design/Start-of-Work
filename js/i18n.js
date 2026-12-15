@@ -1,7 +1,7 @@
 /* UA / EN translations. Keys are referenced by data-i, data-ia, data-cap-i, data-alt-i in index.html */
 window.SEKU_I18N = {
   "uk": {
-    "_title": "SEKU.DESIGN — Кузьмич Сергій · WordPress & Frontend",
+    "_title": "SEKU.DESIGN — Сергій · WordPress & Frontend",
     "_desc": "Від макета до запуску: WordPress, Elementor, WooCommerce, Custom-Code.",
     "_lb": "Медіагалерея",
     "_lbX": "Закрити",
@@ -10,7 +10,7 @@ window.SEKU_I18N = {
     "h1_1": "Від макета",
     "h1_2": "до запуску",
     "lead": "Web-розробник і дизайнер: збираю сайти та магазини на WordPress. Одна людина, від Figma до живого проєкту.",
-    "tag1": "(Кузьмич Сергій)",
+    "tag1": "(Розробка сайту)",
     "tag3": "(4+ роки досвіду)",
     "why_h2": "Чому зі мною <span class=\"o\">просто</span>",
     "st1_k": "(роки досвіду)",
@@ -136,7 +136,7 @@ window.SEKU_I18N = {
     "cta_k": "(Безкоштовно)",
     "cta_h": "Дам <span class=\"wh\">три</span> поради до вашого сайту",
     "cta_p": "Надішліть посилання на сайт або макет у Figma, і я підкажу, що покращити в адаптиві, швидкості та структурі.",
-    "foot": "© <b>SEKU.DESIGN</b> (Кузьмич Сергій)",
+    "foot": "© <b>SEKU.DESIGN</b> (Сергій)",
     "nav_why": "Чому я",
     "nav_services": "Послуги",
     "nav_stack": "Стек",
@@ -170,7 +170,7 @@ window.SEKU_I18N = {
     "pdf_toast": "Завантаження розпочато"
   },
   "en": {
-    "_title": "SEKU.DESIGN — Serhii Kuzmych · WordPress & Frontend",
+    "_title": "SEKU.DESIGN — Serhii · WordPress & Frontend",
     "_desc": "From mockup to launch: WordPress, Elementor, WooCommerce, Custom-Code.",
     "_lb": "Media gallery",
     "_lbX": "Close",
@@ -179,7 +179,7 @@ window.SEKU_I18N = {
     "h1_1": "From mockup",
     "h1_2": "to launch",
     "lead": "Web developer & designer: building websites and stores on WordPress. One person, from Figma to a live project.",
-    "tag1": "(Serhii Kuzmych)",
+    "tag1": "(Website Development)",
     "tag3": "(4+ years of experience)",
     "why_h2": "Why it’s <span class=\"o\">easy</span> with me",
     "st1_k": "(years of experience)",
@@ -305,7 +305,7 @@ window.SEKU_I18N = {
     "cta_k": "(Free)",
     "cta_h": "I’ll give you <span class=\"wh\">three</span> tips for your website",
     "cta_p": "Send a link to your website or Figma mockup, and I’ll show what to improve in responsiveness, speed, and structure.",
-    "foot": "© <b>SEKU.DESIGN</b> (Serhii Kuzmych)",
+    "foot": "© <b>SEKU.DESIGN</b> (Serhii)",
     "nav_why": "Why me",
     "nav_services": "Services",
     "nav_stack": "Stack",
